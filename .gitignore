@@ -1,0 +1,25 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Maven
+target/
+
+# Java
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# Vaadin / Node
+node_modules/
+.vaadin/
+
+# Local environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
